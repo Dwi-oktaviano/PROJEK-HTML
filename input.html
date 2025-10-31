@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>membuat elemen input</title>
+
+</head>
+<style>
+input[type=text] {width: 100%; padding: 12px 20px; margin: 8px 0; box-sizing: border-box;}
+body{padding: 25px;}
+label {display: block; margin-bottom: 5px; font-weight: bold;}
+form {width: 300px; margin: 20px;}
+
+</style>
+<body>
+    <form>
+<label for="nama">E-mail</label>
+<input type="text" name="e-mail" id="e-mail">
+<label for="alamat">Password</label>
+<input type="text" name="pw" id="pw">
+<label for="status">status</label>
+<select id="status" name="status">
+    <option value="siswa">siswa</option>
+    <option value="guru">guru</option>
+    </select>
+    <form> <br>
+        <br>
+<button type="submit">login</button>
+    </form>
+    
+</body>
+</html>
